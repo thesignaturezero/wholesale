@@ -74,7 +74,7 @@ destinations.filter(item => item.url.trim()).forEach(item => {
   a.className = "link";
   a.href = item.url;
   if (item.download) {
-    a.download = "The_Signature_Business_Proposal.docx";
+    a.download = "The_Signature_Business_Proposal.pdf";
   }
   a.target = (item.download || item.url.startsWith("mailto:") || item.url.startsWith("tel:")) ? "_self" : "_blank";
   if (!item.url.startsWith("mailto:") && !item.url.startsWith("tel:")) a.rel = "noopener noreferrer";
