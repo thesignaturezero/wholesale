@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#064b50">
+  <meta name="description" content="Connect with The Signature — stationery, gifts and printing.">
+  <title>Connect with The Signature</title>
+  <style>
+    :root { --teal:#064b50; --teal2:#08747a; --ink:#172326; --muted:#667579; --paper:#f5f8f7; }
+    * { box-sizing:border-box }
+    body { margin:0; min-height:100vh; background:var(--paper);
+      font-family:Arial,Helvetica,sans-serif; color:var(--ink); padding:0 16px 40px; }
+    .wrap { width:min(100%,490px); margin:0 auto; }
+    header { text-align:center; color:white; background:var(--teal); width:100vw; margin-left:calc((100% - 100vw) / 2); padding:12px 16px 34px; }
+    .logo img { width:100%; height:100%; object-fit:cover; border-radius:50%; display:block; }
+    .logo { width:82px; height:82px; border-radius:50%; overflow:hidden; background:#fff; color:var(--teal); display:grid; place-items:center;
+      margin:0 auto 13px; font-weight:800; font-size:23px; letter-spacing:-1px; box-shadow:0 8px 24px #002d3040; }
+    .header-brand { display:block; width:min(100%, 320px); height:auto; margin:0 auto 7px; }
+    header p { margin:0; color:#d8eeee; font-size:14px; background:transparent; }
+    .categories { display:flex; flex-direction:column; gap:4px; background:var(--teal); }
+    .panel { background:white; border-radius:20px; padding:22px 18px 18px; box-shadow:0 12px 34px #073c4018; }
+    .eyebrow { color:var(--teal2); text-transform:uppercase; letter-spacing:1.7px; font-size:11px; font-weight:800; margin:2px 5px 15px; }
+    .links { display:grid; gap:11px; }
+    .link { min-height:62px; display:flex; align-items:center; gap:14px; padding:11px 14px; border:1px solid #e8eeee;
+      border-radius:13px; text-decoration:none; color:var(--ink); font-size:16px; font-weight:700; transition:transform .15s,box-shadow .15s; }
+    .link:hover { transform:translateY(-2px); box-shadow:0 7px 18px #123b3d12; }
+    .icon { width:39px; height:39px; border-radius:11px; display:grid; place-items:center; color:white; flex:0 0 39px; }
+    .icon svg { width:21px; height:21px; fill:currentColor; }
+    .google { background:#e94235 } .instagram { background:#d62976 } .facebook { background:#1877f2 }
+    .youtube { background:#e62117 } .whatsapp { background:#20bd69 } .email { background:#08747a } .maps { background:#4285f4 } .proposal { background:#08747a }
+    .arrow { margin-left:auto; color:#9aabad; font-size:20px; font-weight:400; }
+    .note { color:var(--muted); text-align:center; font-size:12px; line-height:1.5; margin:17px 8px 2px; }
+    footer { text-align:center; color:#d8eeee; font-size:11px; margin-top:22px; }
+    @media (max-width:360px) { h1{font-size:23px}.link{font-size:14px} }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="logo"><img src="logo.webp" alt="The Signature logo"></div>
+      <img class="header-brand" src="The_Signature.jpeg" alt="The Signature">
+      <div class="categories">
+        <p>Stationery· Project Supplies· Printing· Xerox</p>
+		<p>Fancy Items· Toys· Fashion Jewelry</p>
+        <p>Resin Clocks & Keychains· Customized Gifts</p>
+      </div>
+    </header>
+    <section class="panel" aria-label="Connect with The Signature">
+      <div class="eyebrow">Connect with us</div>
+      <nav class="links" id="links"></nav>
+      <p class="note">Thank you for connecting with us. We look forward to serving you!</p>
+    </section>
+    <footer>© <span id="year"></span> The Signature</footer>
+  </main>
+<script>
+/*
+  THE SIGNATURE LINKS.
+  To change a destination later, edit its URL below.
+*/
+const destinations = [
+  { label: "Review us on Google", url: "", style: "google", icon: "★" },
+  { label: "Follow us on Instagram", url: "", style: "instagram", icon: "◎" },
+  { label: "Like us on Facebook", url: "", style: "facebook", icon: "f" },
+  { label: "Subscribe on YouTube", url: "", style: "youtube", icon: "▶" },
+  { label: "Chat with The Signature..", url: "https://wa.me/918925369122", style: "whatsapp", icon: "◔" },
+  { label: "Call The Signature", url: "tel:+918925369122", style: "email", icon: "☎" },
+  { label: "Email The Signature", url: "mailto:thesignaturezero@gmail.com", style: "email", icon: "✉" },
+  { label: "Download Business Proposal", url: "The_Signature_Business_Proposal.docx", style: "proposal", icon: "↓", download: true }
+];
+const list = document.getElementById("links");
+destinations.filter(item => item.url.trim()).forEach(item => {
+  const a = document.createElement("a");
+  a.className = "link";
+  a.href = item.url;
+  if (item.download) {
+    a.download = "The_Signature_Business_Proposal.docx";
+  }
+  a.target = (item.download || item.url.startsWith("mailto:") || item.url.startsWith("tel:")) ? "_self" : "_blank";
+  if (!item.url.startsWith("mailto:") && !item.url.startsWith("tel:")) a.rel = "noopener noreferrer";
+  const icon = document.createElement("span");
+  icon.className = "icon " + item.style;
+  icon.textContent = item.icon;
+  const label = document.createElement("span");
+  label.textContent = item.label;
+  const arrow = document.createElement("span");
+  arrow.className = "arrow";
+  arrow.textContent = "›";
+  a.append(icon, label, arrow);
+  list.appendChild(a);
+});
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
