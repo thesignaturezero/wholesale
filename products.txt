@@ -1,0 +1,518 @@
+# THE SIGNATURE PRODUCT CATALOGUE
+# One product per line: Product Name;Selling Price
+# A product listed here is treated as AVAILABLE.
+# A product not listed here is treated as UNAVAILABLE.
+# Enter the price as a number (without the rupee symbol).
+# Example: JK Copier A4 75 GSM;285
+2 in 1 OTG (Mobile Accessories);100.00
+2 in 1 water colour painting set ;199.00
+3 in 1 charger cable (Mobile Accessories);200.00
+5 rupees pen;5.00
+5 subject notebook (spiral) ;150.00
+6 Rupees Pen;6.00
+7 o clock blade;40.00
+7 o clock shaving set;49.00
+7 rupees pen;7.00
+9 volt battery wire;10.00
+A4 brown sheet ;2.00
+A4 Sheet;1.00
+accounts book (big);100.00
+accounts book (small);90.00
+apsara pencil (black);6.00
+apsara pencil (white);9.00
+apsara small gift pack;14.00
+baby doll (6 piece);199.00
+balloon air pump;45.00
+balloon plain;10.00
+balloon smiley and design;15.00
+balpam (slate) ;10.00
+Barbie Doll (big box);299.00
+BDay Candle;15.00
+bhikshu fountain pen;25.00
+Big buttons (2 Holes);5.00
+big heart sticker for projects;30.00
+big monster hanging / keychain;220.00
+birthday candle set (with topper and candles) ;130.00
+board pin;50.00
+boric (carrom) powder;10.00
+bottu (very small) (round( (red);15.00
+bottu colour sonu (round);10.00
+bottu long;5.00
+bottu paras (small) (various size) (round( (red);15.00
+bottu round (paras);10.00
+bottu round (singoori) (big);7.00
+bottu round (singoori) (small) (various size);5.00
+bottu silver sonu (long);10.00
+bracelet couple;35.00
+bracelet round;20.00
+brown cover (long);60.00
+brown cover (long) (shree sunda);75.00
+brown cover (short);25.00
+brown cover kaki (long);60.00
+brown cover kaki (long) (fat);100.00
+brown packing tape (big);55.00
+brown packing tape (small);25.00
+Buds;10.00
+Cable Protector (Mobile Accessories);23.00
+Calculator (Big);199.00
+Calculator (Small);120.00
+Calculator (Small);120.00
+camlin 0.7 mm pencil lead;6.00
+camlin scholar essential geometry box;80.00
+camlin scholar geometry box;150.00
+camlin white glue (fevicol);10.00
+candle (colour) (big);75.00
+candle (colour) (medium);20.00
+candle (regular) (small);9.00
+chalk (colour);1.00
+chalk (white);15.00
+chart;10.00
+chop stick (big);5.00
+chop stick (medium);1.50
+chop stick (small);1.00
+cigarette lighter;15.00
+clay (big);30.00
+clay (small);5.00
+Cloth hanging nylon rope (big);35.00
+Cloth hanging nylon rope (small);15.00
+colour paper;5.00
+colour paper tag;2.00
+colour pencil (small);12.00
+Colour Tape for Projects;10.00
+Colourful Flexibe String (for projects);3.00
+colouring (drawing) book;60.00
+colouring (drawing) book type 2;40.00
+comb (small);10.00
+comb baby lice;20.00
+comb gilt widthy (raja);30.00
+comb lice (big);30.00
+comb lice (small);10.00
+comb long (raja);30.00
+comb set;149.00
+comb stylish;99.00
+Compass (Sea) (Big);100.00
+Compass (Sea) (Small);80.00
+correction pen (whitner) (white tiger);9.00
+correction tape;50.00
+courier bag (cover) (green);9.00
+craft villa foam sticker;40.00
+cricket bat (type 1);150.00
+cricket bat (type 2);250.00
+cricket bat (type 3);200.00
+cutie unicorn gift pack 10 piece;199.00
+dcore paper binder clips 32mm;5.00
+design marriage / gift cover;3.00
+design night lamp (green butterfly);450.00
+design ruler;20.00
+disco band black;10.00
+disco band colour;10.00
+Disposable Plastic Gloves (Pair);5.00
+disposable spoon;3.00
+doms crayons (small);10.00
+doms eraser;3.00
+doms geofine geometry box;80.00
+doms geotron geometry box;100.00
+doms gift set (small);20.00
+doms gift set (small) (mini);15.00
+doms pencil sharpener;3.00
+doms sketch pen (big);35.00
+doms sketch pen (small);15.00
+doms unicorn 150 kit (stationary);150.00
+doom night lamp;350.00
+Double Sided Tape ((Big);30.00
+Double Sided Tape (Small);7.00
+Earphone (Mobile Accessories);99.00
+earring (double) (male);30.00
+earring (single) (male);20.00
+earring button (type 2);5.00
+earring button (type1);24.00
+earring eye;10.00
+earring heart various colour;20.00
+earring pearl and others;5.00
+earring rose;12.00
+earring star;15.00
+earring stone;17.00
+earring stopper (Pair)  (Type 1);3.00
+earring stopper (Pair)  (Type 2);4.00
+earring stopper (Pair)  (Type 3);5.00
+earring various design;10.00
+earring various design (7);7.00
+Electric Holder (Electric Accessories);40.00
+Electric Plug (Electric Accessories);35.00
+Electronic Project Kit (fan, motor, switch etc);50.00
+electronic writing pad;120.00
+eraser (for pen and ball pen);9.00
+eraser smiley round (4 piece);18.00
+eraset gift set;150.00
+eraset gift set;100.00
+eraset gift set;65.00
+evanta mini tape dispencer;80.00
+Eveready Battery [big] (AA);20.00
+Eveready Battery [small] (AAA);20.00
+Examiation Pad (70);70.00
+Examiation Pad (85);85.00
+Examiation Pad (90);90.00
+Examiation Pad (big);100.00
+Examiation Pad (transparent);150.00
+eye liner;50.00
+eyebrow pencil (black);15.00
+eyebrow pencil (blue);20.00
+eyetex (kumkum) (black);10.00
+eyetex (kumkum) (maroon);10.00
+eyetex (kumkum) (red);10.00
+eyetex mini box;15.00
+faber-castell gift set;130.00
+face mask (black);2.00
+face mask (blue);2.00
+fancy eraser mix (cylindrical);3.00
+fancy eraser mix (icecream, gass, melon etc);10.00
+feeding bottle brush (big);25.00
+feeding bottle brush (small);15.00
+feeding bottle nipple ;25.00
+fevi stick;10.00
+fevi stick (brand) ;15.00
+fevicol white;10.00
+fevicol white (small);5.00
+fevikwik;5.00
+figo liquid roller pen;10.00
+figo perican;30.00
+file (document saver);135.00
+file (L file0 (2 side open, 2 side closed);10.00
+file (top open, 3 side closed);7.00
+File 100;100.00
+File 25;25.00
+file 35;35.00
+File 50;50.00
+File 60;60.00
+file 75;75.00
+Flair Mechanical Pencil;10.00
+flair scale (small);5.00
+flashing squirrel (toy);120.00
+frozen fever gift pack;199.00
+funnel;10.00
+gas stove lighter (type 1);99.00
+gas stove lighter (type 2);125.00
+gas stove lighter (type 3);115.00
+Gift set (pink);250.00
+gift sheet;10.00
+gillette presto shaving set;88.00
+glitter foam sheet ;10.00
+goldfish wiro notebook spiral;140.00
+graph book;23.00
+graph sheet;2.00
+hair clip (assorted);10.00
+hair net (big);15.00
+hair net (small);10.00
+hairband;5.00
+hairband (black) (multi design) (per piece);7.00
+Hairband (hair aligner);60.00
+hairband (jalaram);20.00
+hairband (per piece);7.00
+hairband assorted colour;20.00
+hairband mini colourful ;15.00
+hairband red and black;10.00
+hairband shining jarigai ;10.00
+hairclip mini colourful ;17.00
+hairclip with stone;60.00
+hairclip with stone (type 2);15.00
+happy day (gift pack) with watch;199.00
+happy girls baby phone;79.00
+happy learning aanuu gift pack;150.00
+Hauser 2.0  mm pencil lead;9.00
+Hero Fountain Pen;50.00
+highlighter;25.00
+hi-watt battery (9 Volt);20.00
+icecream stick (colour) (big);60.00
+icecream stick (colour) (small);40.00
+icecream stick (regular) (big);60.00
+icecream stick (regular) (small);40.00
+Insulation (electric) Tape;10.00
+juniior natraj geometry box;85.00
+kagnaroo stapler small pen, keychain set;96.00
+kajal ;10.00
+kangaroo stapler (big);75.00
+kangaroo stapler (smal);75.00
+kangaroo stapler pin (standard);12.00
+karchief (checked) (men) ;49.00
+keychain bell;70.00
+keychain black catwomen;50.00
+keychain god;50.00
+keychain leather vehicle;30.00
+keychain trunk;35.00
+keychain with light;70.00
+keychain wooden rotate;50.00
+kitchen scrubber silver (exu);15.00
+kitchen sticker (big);40.00
+kitchen sticker (small);30.00
+knife (big);15.00
+knife (medium);9.00
+knife (small);5.00
+kumkum (sri sadhna) 11 colours;35.00
+kundan direct fill ball pen;8.00
+kundoosi (paper pen);10.00
+label;10.00
+ladies purse (type 1) (velvet);10.00
+ladies purse (type 2) (1 zip);10.00
+ladies purse (type 3) (2 zip);20.00
+Lamination Pouch (ID Size);7.00
+Laser Light Green (Big);499.00
+laser pointer (big);150.00
+laser pointer (small);90.00
+led 2 piece (project);25.00
+Led Night Lamp Green (Electric Accessories);50.00
+Led Night Lamp Red (Electric Accessories);50.00
+Led Night Lamp White (Electric Accessories);50.00
+light (like small watch battery candle);20.00
+lip balm;60.00
+lipstick;50.00
+lock (medium);60.00
+luxo colour pen;10.00
+magnet;10.00
+maps;2.00
+marriage / gift cover (coin) (type 1);10.00
+marriage / gift cover (coin) (type 2);8.00
+Measuring Tape;35.00
+Mechanical Pencil (Pencil Shape);10.00
+Mechanical Pencil (Woddy);10.00
+Mechnical Pencil (Woody);10.00
+metal cloth clip (long) (type 1);50.00
+metal cloth clip short (type 2);60.00
+mini notebook;8.00
+Miscellaneous;1.00
+Mobile Charm (Mobile Accessories);100.00
+Mobile Charm (Mobile Accessories);150.00
+Mobile Charm (Mobile Accessories);180.00
+Mobile Charm (Mobile Accessories);90.00
+mobile water protector cover;250.00
+Moble Ear Bud (Mobile Accessories) (1 pair);10.00
+moon (sphere) ball;60.00
+mseal;10.00
+multipurpose deer tree hanger;249.00
+Nail Cutter (Bess) (Big);30.00
+Nail Cutter (Bess) (Medium);23.00
+Nail Cutter (small);15.00
+nail polish;10.00
+nail polish remover;20.00
+napthalene ball (white) (big);10.00
+napthalene ball (white) (small);10.00
+natraj geometry box (export quality);95.00
+natraj pencil;5.00
+natraj ruler (big);12.00
+natraj ruler (small);5.00
+natraj small gift pack;15.00
+needles ((3.5 Inch) (20 piece pack);15.00
+notebook long 1SR 120p (skybird) (record note);60.00
+notebook long R 120p (skybird);60.00
+notebook long R 160p (skybird);70.00
+notebook long R 172p (classmate);58.00
+notebook long R 192p (skybird);90.00
+notebook long R 80p (skybird);45.00
+notebook long U 120p (skybird);55.00
+notebook long U 160p (skybird);70.00
+notebook long U 172p (classmate);58.00
+notebook long U 192p (skybird);90.00
+notebook long U 80p (skybird);45.00
+notebook short 2L 116p (skybird);32.00
+notebook short 4L 172p (classmate);30.00
+notebook short R 120p (skybird);35.00
+notebook short R 172p (classmate);30.00
+notebook short U 120p (skybird);35.00
+notebook short U 172p (classmate);30.00
+otg - usb;75.00
+OTG (Mobile Accessories);10.00
+OTG Charging Cable Red 65w (Mobile Accessories);150.00
+padlock (small);25.00
+paper binder 41mm;10.00
+paper binder clips 25mm;3.00
+paper binder clips 32mm;5.00
+Paper Clip (26mm);27.00
+paper clips colour (26mm);30.00
+paper cup (big);150.00
+paper cup (small);70.00
+paper fevigum;5.00
+paper tape (big);55.00
+paper tape (small);25.00
+pen (glitter) (flair);10.00
+Pen Black (Ball) (UnoMax);10.00
+Pen Black (Ball) (XO);10.00
+Pen Black (Gel) (UnoMax);10.00
+Pen Black (Gel) (XO);10.00
+Pen Blue (Ball) (Doms);10.00
+Pen Blue (Ball) (Flair Woody);10.00
+Pen Blue (Ball) (UnoMax);10.00
+Pen Blue (Ball) (XO Glow);10.00
+Pen Blue (Ball) (XO);10.00
+Pen Blue (Gel) (Flair);10.00
+Pen Blue (Gel) (HO);10.00
+Pen Blue (Gel) (UnoMax Clear);10.00
+Pen Blue (Gel) (UnoMax Geltron);10.00
+Pen Blue (Gel) (UnoMax Pop);10.00
+pen cartridge (black) (3 piece per pack);10.00
+pen cartridge (blue) (3 piece per pack);10.00
+pen cartridge jar (4 Piece);10.00
+Pen Red (Ball) (UnoMax);10.00
+pen stand;120.00
+pencil (florescent);5.00
+pencil (shift);13.00
+pencil box;90.00
+pencil box;150.00
+pencil box (magnetic);150.00
+pencil box (magnetic);100.00
+pencil box (magnetic) (small);60.00
+pencil box (pencil shape);40.00
+Pencil Compass;20.00
+Pencil Knife;10.00
+pencil pouch (2 zip);48.00
+pencil pouch (blue);250.00
+pencil pouch (small);20.00
+pentonic ball pen (blue);10.00
+Permanent Marker (big) (black);22.00
+Permanent Marker (small) (black);15.00
+Phone Holder Metal (Bike) PT25;250.00
+photo sheet;8.00
+pikeman card;10.00
+pilot pen;60.00
+plain marriage cover (white);2.00
+plastic ball (big);10.00
+plastic ball (small);5.00
+plastic cloth clip (black);25.00
+plastic cloth clip (colour);25.00
+plastic round comb (big);10.00
+plastic round comb (small);5.00
+pokemen (mini);10.00
+Polythene cover (big);6.00
+Polythene cover (small);3.00
+pom pom;15.00
+powder box;15.00
+premier cello tape;7.00
+Printout B/W (Doc);4.00
+Printout Colour;10.00
+Protector;7.00
+Punching Machine (1 Holes);130.00
+Punching Machine (2 Holes);112.00
+raincoat;80.00
+Resin Clock 14 Inch;1,200.00
+Resin keychain (Letter P);99.00
+Ribbon (Black);10.00
+Ribbon (White);10.00
+ruler (cubic);30.00
+safety pin (big);30.00
+safety pin (extra large);12.00
+safety pin (small);15.00
+scissor (medium);20.00
+shuttle cork;15.00
+slide black;10.00
+slide black (white dot);12.00
+slide patta (black);20.00
+slide triangle (black);25.00
+slime (clay);20.00
+small mirror for projects;14.00
+Smiley Ball;20.00
+smiley keychain (yellow);50.00
+soap box (big);25.00
+soap box (small);10.00
+soap brush;15.00
+spiral notebook (mini);18.00
+spring hairband (5 colours) (big);10.00
+spring hairband (5 colours) (small);7.00
+stencil alphabet and numbers (stationary);14.00
+stick file ;10.00
+sticker pack for projects;5.00
+Sticky Notes (1 Set);55.00
+Sticky Notes (2 Set);65.00
+Sticky Notes (3 Sets);75.00
+stone green for projects;90.00
+stone violet for projects;110.00
+stone white for projects;100.00
+storage box;450.00
+striker (striger) (carrom);15.00
+Super Fast Charging Cable (Mobile Accessories);100.00
+switch (school project);10.00
+tape (mini);15.00
+tape (small) (for tape dispencer);10.00
+Taseel (Brown);25.00
+Taseel (colourful);20.00
+tea filter (small);10.00
+tennis ball;40.00
+tissue paper;12.00
+toilet brush;15.00
+tongue cleaner;10.00
+Toothpick;10.00
+Tourch (Rechargable);200.00
+Tourch USB Recharger;275.00
+Toys  Doctor Set (big);150.00
+Toys  Doctor Set (small);130.00
+Toys (6 doll set);199.00
+toys (bike);220.00
+toys (building blocks);99.00
+Toys (bulls eye arrow);220.00
+Toys (car die cast);399.00
+toys (car scatting);199.00
+toys (car) (manual) (mini);30.00
+toys (colourfull) (doll);150.00
+Toys (doctor set inside box);399.00
+toys (flight) (manual) (mini);30.00
+toys (helicopter);350.00
+toys (hello kitty) (mini train);110.00
+toys (jcb) (remote control);399.00
+toys (jcb) (small);150.00
+toys (kilukkam big);249.00
+toys (kilukkam small);149.00
+toys (kilullam) (seperate);90.00
+toys (kitchen set) (yellow);150.00
+Toys (manual) (car) (red);250.00
+Toys (manual) (train);250.00
+Toys (Military Force);299.00
+toys (multi set);199.00
+toys (panda) (small);110.00
+toys (piano);199.00
+toys (rolling ball game);175.00
+toys (rotating bambaram with handle);150.00
+Toys (scatting);180.00
+toys (space);150.00
+Toys (spider web);249.00
+toys (storewell) (beerow) (berow);220.00
+toys (unjal swing);199.00
+toys currency note ;13.00
+Toys kitchen set ;200.00
+toys racing car (f7);350.00
+Tplus Earphone (Mobile Accessories);180.00
+transparent hook;6.00
+transparent packing tape (big);50.00
+transparent packing tape (small);25.00
+transparent water bottle (straw);125.00
+transparrent pencil pouch (brown closer);25.00
+transparrent pencil pouch (orange closer);15.00
+transparrent pencil pouch (red closer);15.00
+tulip hanging hook (yellow);60.00
+TVK hand band;10.00
+twine thread (white);30.00
+type 1 colour stone for projects;25.00
+type 2 colour stone for projects;50.00
+type 3 colour stone for projects;65.00
+type 4 colour stone for projects;150.00
+Umbrella (double fold);150.00
+umbrella (triple fold);170.00
+uno card (no mercy);150.00
+uno card (pokeman);95.00
+uno card (std);60.00
+USB Led (Mini);20.00
+vessel cleaning scrub colour;10.00
+water bootle(transparent);110.00
+water bottle (blue);55.00
+water bottle (metal);350.00
+water bottle (red);75.00
+water bottle (semi transparent);75.00
+water bubbles (big);35.00
+water bubbles (small);10.00
+water colour (big);25.00
+water colour (small);12.00
+water filter (big);15.00
+water led cencor;20.00
+water sprayer;20.00
+water video game;99.00
+whistle;10.00
+white board marker;30.00
+wooden ruler (big);13.00
+Xerox B/W Doc;2.00
+Xerox Colour;10.00

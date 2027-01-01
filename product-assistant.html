@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#064b50">
+<title>Product Assistant | The Signature</title>
+<style>
+:root{--teal:#064b50;--teal2:#08747a;--paper:#f3f7f6;--ink:#172326;--muted:#667579;--line:#e3ebea}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font-family:Arial,Helvetica,sans-serif;color:var(--ink);min-height:100vh;padding:18px 12px}
+.shell{width:min(100%,560px);margin:0 auto;background:#fff;border-radius:20px;box-shadow:0 12px 34px #073c4018;overflow:hidden;display:flex;flex-direction:column;min-height:min(760px,calc(100vh - 36px))}
+header{background:var(--teal);color:#fff;padding:19px 20px}header h1{font-size:20px;margin:0 0 5px}header p{font-size:13px;color:#d8eeee;margin:0}.back{display:inline-block;color:#d8eeee;text-decoration:none;font-size:12px;margin-bottom:13px}
+#status{font-size:11px;color:#d8eeee;margin-top:9px}.messages{padding:18px;display:flex;flex-direction:column;gap:12px;flex:1;overflow-y:auto;background:#fbfdfc}
+.msg{max-width:88%;padding:12px 14px;border-radius:15px;font-size:14px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}.bot{align-self:flex-start;background:#edf3f2;border-bottom-left-radius:4px}.user{align-self:flex-end;background:#d9f2e1;border-bottom-right-radius:4px}
+.composer{display:flex;gap:9px;padding:13px;border-top:1px solid var(--line);background:#fff}.composer input{min-width:0;flex:1;border:1px solid #d7e2e0;border-radius:24px;padding:13px 15px;font-size:14px;outline:none}.composer input:focus{border-color:var(--teal2)}.composer button{border:0;border-radius:50%;width:46px;height:46px;background:var(--teal);color:#fff;font-size:19px;cursor:pointer}.hint{text-align:center;color:var(--muted);font-size:11px;padding:0 12px 12px;margin:0}
+</style>
+</head>
+<body>
+<div class="shell">
+<header><a class="back" href="index.html">← Back to The Signature</a><h1>The Signature – Product Assistant</h1><p>Ask us about product availability and prices.</p><div id="status">Welcome to The Signature! We're here to help.</div></header>
+<main class="messages" id="messages" aria-live="polite"></main>
+<form class="composer" id="chatForm"><input id="question" type="text" placeholder="Type your product enquiry…" autocomplete="off" aria-label="Your product enquiry"><button type="submit" aria-label="Send">➤</button></form>
+<p class="hint">Thank you for using The Signature Product Assistant!</p>
+</div>
+<script>
+// The catalogue is a public text file in this GitHub Pages repository.
+const CATALOGUE_URL = "products.txt";
+let products = [];
+let catalogueReady = false;
+let lastProduct = null;
+const messages = document.getElementById("messages");
+const statusEl = document.getElementById("status");
+
+function addMessage(text, who) {
+  const el = document.createElement("div");
+  el.className = "msg " + who;
+  el.textContent = text;
+  messages.appendChild(el);
+  messages.scrollTop = messages.scrollHeight;
+}
+function normalize(text) {
+  return text.toLowerCase()
+    // Remove apostrophes before tokenizing, so “it's” becomes “its”
+    // instead of the two tokens “it s”.
+    .replace(/'/g, "")
+    .replace(/[^a-z0-9]+/g, " ").trim().replace(/\s+/g, " ");
+}
+function parseCatalogue(text) {
+  return text.split(/\r?\n/).map(line => line.trim()).filter(line => line && !line.startsWith("#")).map(line => {
+    const parts = line.split(";");
+    if (parts.length < 2) return null;
+    const name = parts[0].trim();
+    const price = parts.slice(1).join(";").trim();
+    if (!name) return null;
+    return { name, price, normalized: normalize(name), tokens: normalize(name).split(" ").filter(Boolean) };
+  }).filter(Boolean);
+}
+async function loadCatalogue() {
+  try {
+    const response = await fetch(CATALOGUE_URL + "?v=" + Date.now(), { cache: "no-store" });
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    products = parseCatalogue(await response.text());
+    catalogueReady = true;
+    // Product count is intentionally hidden from customers.
+    addMessage("Welcome to The Signature. Please tell us which product you are looking for.", "bot");
+  } catch (error) {
+    statusEl.textContent = "Catalogue could not be loaded";
+    addMessage("Sorry, I cannot access our product catalogue right now. Please try again later or contact The Signature on WhatsApp.", "bot");
+  }
+}
+const filler = new Set(["do","you","have","is","are","there","any","the","a","an","please","tell","me","about","check","availability","available","in","stock","price","cost","much","what","whats","how","for","of","item","product","looking","need","want","i","would","like","know","give","show","can","get","its","it"]);
+function productQuery(text) {
+  return normalize(text).split(" ").filter(word => word && !filler.has(word)).join(" ");
+}
+function findProduct(text) {
+  const query = productQuery(text);
+  if (!query) return { product: null, matches: [] };
+
+  const qTokens = [...new Set(query.split(" ").filter(Boolean))];
+
+  const exact = products.filter(p => p.normalized === query);
+  if (exact.length === 1) return { product: exact[0], matches: [] };
+  if (exact.length > 1) return { product: null, matches: exact };
+
+  // Require all search words to match; if several products qualify, ask the customer.
+  const allWordsMatch = products.filter(p =>
+    qTokens.every(token => p.tokens.includes(token))
+  );
+  if (allWordsMatch.length === 1) return { product: allWordsMatch[0], matches: [] };
+  if (allWordsMatch.length > 1) return { product: null, matches: allWordsMatch };
+
+  // Tolerant fallback for queries containing extra or missing words.
+  const ranked = products.map(p => {
+    const matched = qTokens.filter(t => p.tokens.includes(t)).length;
+    const coverage = matched / qTokens.length;
+    const precision = matched / Math.max(p.tokens.length, 1);
+    return { product: p, score: coverage * 0.75 + precision * 0.25, matched };
+  }).filter(x => x.matched > 0).sort((a,b) => b.score - a.score);
+
+  if (!ranked.length || ranked[0].score < 0.58) return { product: null, matches: [] };
+
+  const tied = ranked.filter(x =>
+    Math.abs(x.score - ranked[0].score) < 0.000001
+  ).map(x => x.product);
+
+  if (tied.length > 1) return { product: null, matches: tied };
+  return { product: ranked[0].product, matches: [] };
+}
+function asksPrice(text) {
+  return /\b(price|cost|how much|rate|mrp|selling price)\b/i.test(text);
+}
+function asksAvailability(text) {
+  return /\b(available|availability|have|stock|in stock|do you sell)\b/i.test(text);
+}
+function formatPrice(value) {
+  const cleaned = value.trim();
+  if (!cleaned) return "The price has not been provided in our catalogue.";
+  return "Price: ₹" + cleaned + ".";
+}
+function replyTo(text) {
+  if (!catalogueReady) { addMessage("The product catalogue is still loading. Please try again in a moment.", "bot"); return; }
+  const priceAsked = asksPrice(text);
+  const result = findProduct(text);
+  let product = result.product;
+
+  // A short follow-up such as “what is its price?” refers to the last product discussed.
+  if (!product && !result.matches.length && priceAsked && lastProduct && !productQuery(text)) {
+    product = lastProduct;
+  }
+
+  if (result.matches.length) {
+    lastProduct = null;
+    const options = result.matches.map(p => "• " + p.name).join("\n");
+    addMessage("I found more than one matching product. Please tell me which one you mean:\n" + options, "bot");
+    return;
+  }
+
+  if (!product) {
+    addMessage("I couldn't find that product in our current catalogue. Please check the spelling of the product name or description and try again.", "bot");
+    return;
+  }
+  lastProduct = product;
+  if (priceAsked) addMessage("Yes, " + product.name + " is available.\n" + formatPrice(product.price), "bot");
+  else addMessage("Yes, " + product.name + " is available.", "bot");
+}
+document.getElementById("chatForm").addEventListener("submit", event => {
+  event.preventDefault();
+  const input = document.getElementById("question");
+  const text = input.value.trim();
+  if (!text) return;
+  addMessage(text, "user");
+  input.value = "";
+  replyTo(text);
+});
+loadCatalogue();
+</script>
+</body>
+</html>
