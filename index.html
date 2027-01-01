@@ -25,6 +25,8 @@
     .link { min-height:62px; display:flex; align-items:center; gap:14px; padding:11px 14px; border:1px solid #e8eeee;
       border-radius:13px; text-decoration:none; color:var(--ink); font-size:16px; font-weight:700; transition:transform .15s,box-shadow .15s; }
     .link:hover { transform:translateY(-2px); box-shadow:0 7px 18px #123b3d12; }
+    .link.featured { border-color:#b8e8d0; background:#f3fcf7; }
+    .link.featured .icon { background:#20bd69; }
     .icon { width:39px; height:39px; border-radius:11px; display:grid; place-items:center; color:white; flex:0 0 39px; }
     .icon svg { width:21px; height:21px; fill:currentColor; }
     .google { background:#e94235 } .instagram { background:#d62976 } .facebook { background:#1877f2 }
@@ -57,20 +59,20 @@
   To change a destination later, edit its URL below.
 */
 const destinations = [
+  { label: "Chat with The Signature...", url: "https://wa.me/918925369122", style: "whatsapp", icon: "◔", featured: true },
+  { label: "Check Product Availability", url: "product-assistant.html", style: "product", icon: "⌕" },
+  { label: "Call The Signature...", url: "tel:+918925369122", style: "email", icon: "☎" },
+  { label: "Download Business Proposal...", url: "The_Signature_Business_Proposal.pdf", style: "proposal", icon: "↓", download: true },
+  { label: "Email The Signature...", url: "mailto:thesignaturezero@gmail.com", style: "email", icon: "✉" },
   { label: "Review us on Google", url: "", style: "google", icon: "★" },
   { label: "Follow us on Instagram", url: "", style: "instagram", icon: "◎" },
   { label: "Like us on Facebook", url: "", style: "facebook", icon: "f" },
-  { label: "Subscribe on YouTube", url: "", style: "youtube", icon: "▶" },
-  { label: "Download Business Proposal...", url: "The_Signature_Business_Proposal.pdf", style: "proposal", icon: "↓", download: true },
-  { label: "Chat with The Signature...", url: "https://wa.me/918925369122", style: "whatsapp", icon: "◔" },
-  { label: "Call The Signature...", url: "tel:+918925369122", style: "email", icon: "☎" },
-  { label: "Email The Signature...", url: "mailto:thesignaturezero@gmail.com", style: "email", icon: "✉" },
-  { label: "Check Product Availability", url: "product-assistant.html", style: "product", icon: "⌕" }
+  { label: "Subscribe on YouTube", url: "", style: "youtube", icon: "▶" }
 ];
 const list = document.getElementById("links");
 destinations.filter(item => item.url.trim()).forEach(item => {
   const a = document.createElement("a");
-  a.className = "link";
+  a.className = "link" + (item.featured ? " featured" : "");
   a.href = item.url;
   if (item.download) {
     a.download = "The_Signature_Business_Proposal.pdf";
