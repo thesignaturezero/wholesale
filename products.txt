@@ -4,10 +4,275 @@
 # A product not listed here is treated as UNAVAILABLE.
 # Enter the price as a number (without the rupee symbol).
 # Example: JK Copier A4 75 GSM;285
+5 subject notebook (spiral) ;150.00
+9 volt battery wire;10.00
+A4 brown sheet ;2.00
 A4 Sheet;1.00
 accounts book (big);100.00
 accounts book (small);90.00
 apsara pencil (black);6.00
 apsara pencil (white);9.00
 apsara small gift pack;14.00
-whistle;10.00
+balpam (slate) ;10.00
+bhikshu fountain pen;25.00
+big heart sticker for projects;30.00
+board pin;50.00
+brown cover (long);60.00
+brown cover (long) (shree sunda);75.00
+brown cover (short);25.00
+brown cover kaki (long);60.00
+brown cover kaki (long) (fat);100.00
+brown packing tape (big);55.00
+brown packing tape (small);25.00
+Calculator (Big);199.00
+Calculator (Small);120.00
+Calculator (Small);120.00
+camlin 0.7 mm pencil lead;6.00
+camlin scholar essential geometry box;80.00
+camlin scholar geometry box;150.00
+camlin white glue (fevicol);10.00
+candle (colour) (big);75.00
+candle (colour) (medium);20.00
+candle (regular) (small);9.00
+chalk (colour);1.00
+chalk (white);15.00
+chart;10.00
+chop stick (big);5.00
+chop stick (medium);1.50
+chop stick (small);1.00
+clay (big);30.00
+clay (small);5.00
+colour paper;5.00
+colour paper tag;2.00
+colour pencil (small);12.00
+Colour Tape for Projects;10.00
+Colourful Flexibe String (for projects);3.00
+colouring (drawing) book;60.00
+colouring (drawing) book type 2;40.00
+Compass (Sea) (Big);100.00
+Compass (Sea) (Small);80.00
+correction pen (whitner) (white tiger);9.00
+correction tape;50.00
+courier bag (cover) (green);9.00
+craft villa foam sticker;40.00
+cutie unicorn gift pack 10 piece;199.00
+dcore paper binder clips 32mm;5.00
+design marriage / gift cover;3.00
+design ruler;20.00
+Disposable Plastic Gloves (Pair);5.00
+disposable spoon;3.00
+doms crayons (small);10.00
+doms eraser;3.00
+doms geofine geometry box;80.00
+doms geotron geometry box;100.00
+doms gift set (small);20.00
+doms gift set (small) (mini);15.00
+doms pencil sharpener;3.00
+doms sketch pen (big);35.00
+doms sketch pen (small);15.00
+doms unicorn 150 kit (stationary);150.00
+Double Sided Tape ((Big);30.00
+Double Sided Tape (Small);7.00
+electronic writing pad;120.00
+eraser (for pen and ball pen);9.00
+eraser smiley round (4 piece);18.00
+eraset gift set;150.00
+eraset gift set;100.00
+eraset gift set;65.00
+evanta mini tape dispencer;80.00
+Eveready Battery [big] (AA);20.00
+Eveready Battery [small] (AAA);20.00
+Examiation Pad (70);70.00
+Examiation Pad (85);85.00
+Examiation Pad (90);90.00
+Examiation Pad (big);100.00
+Examiation Pad (transparent);150.00
+face mask (black);2.00
+face mask (blue);2.00
+fancy eraser mix (cylindrical);3.00
+fancy eraser mix (icecream, gass, melon etc);10.00
+fevi stick;10.00
+fevi stick (brand) ;15.00
+fevicol white;10.00
+fevicol white (small);5.00
+fevikwik;5.00
+figo liquid roller pen;10.00
+figo perican;30.00
+file (document saver);135.00
+file (L file0 (2 side open, 2 side closed);10.00
+file (top open, 3 side closed);7.00
+File 100;100.00
+File 25;25.00
+file 35;35.00
+File 50;50.00
+File 60;60.00
+file 75;75.00
+Flair Mechanical Pencil;10.00
+flair scale (small);5.00
+gift sheet;10.00
+glitter foam sheet ;10.00
+goldfish wiro notebook spiral;140.00
+graph book;23.00
+graph sheet;2.00
+happy day (gift pack) with watch;199.00
+Hauser 2.0  mm pencil lead;9.00
+highlighter;25.00
+hi-watt battery (9 Volt);20.00
+icecream stick (colour) (big);60.00
+icecream stick (colour) (small);40.00
+icecream stick (regular) (big);60.00
+icecream stick (regular) (small);40.00
+Insulation (electric) Tape;10.00
+juniior natraj geometry box;85.00
+kagnaroo stapler small pen, keychain set;96.00
+kangaroo stapler (big);75.00
+kangaroo stapler (smal);75.00
+kangaroo stapler pin (standard);12.00
+knife (big);15.00
+knife (medium);9.00
+knife (small);5.00
+kundoosi (paper pen);10.00
+label;10.00
+Lamination Pouch (ID Size);7.00
+Laser Light Green (Big);499.00
+laser pointer (big);150.00
+laser pointer (small);90.00
+led 2 piece (project);25.00
+Led Night Lamp Green (Electric Accessories);50.00
+Led Night Lamp Red (Electric Accessories);50.00
+Led Night Lamp White (Electric Accessories);50.00
+light (like small watch battery candle);20.00
+luxo colour pen;10.00
+magnet;10.00
+maps;2.00
+marriage / gift cover (coin) (type 1);10.00
+marriage / gift cover (coin) (type 2);8.00
+Measuring Tape;35.00
+Mechanical Pencil (Pencil Shape);10.00
+Mechanical Pencil (Woddy);10.00
+Mechnical Pencil (Woody);10.00
+mini notebook;8.00
+mseal;10.00
+napthalene ball (white) (big);10.00
+napthalene ball (white) (small);10.00
+natraj geometry box (export quality);95.00
+natraj pencil;5.00
+natraj ruler (big);12.00
+natraj ruler (small);5.00
+natraj small gift pack;15.00
+needles ((3.5 Inch) (20 piece pack);15.00
+notebook long 1SR 120p (skybird) (record note);60.00
+notebook long R 120p (skybird);60.00
+notebook long R 160p (skybird);70.00
+notebook long R 172p (classmate);58.00
+notebook long R 192p (skybird);90.00
+notebook long R 80p (skybird);45.00
+notebook long U 120p (skybird);55.00
+notebook long U 160p (skybird);70.00
+notebook long U 172p (classmate);58.00
+notebook long U 192p (skybird);90.00
+notebook long U 80p (skybird);45.00
+notebook short 2L 116p (skybird);32.00
+notebook short 4L 172p (classmate);30.00
+notebook short R 120p (skybird);35.00
+notebook short R 172p (classmate);30.00
+notebook short U 120p (skybird);35.00
+notebook short U 172p (classmate);30.00
+paper binder 41mm;10.00
+paper binder clips 25mm;3.00
+paper binder clips 32mm;5.00
+Paper Clip (26mm);27.00
+paper clips colour (26mm);30.00
+paper cup (big);150.00
+paper fevigum;5.00
+paper tape (big);55.00
+paper tape (small);25.00
+pen (glitter) (flair);10.00
+Pen Black (Ball) (UnoMax);10.00
+Pen Black (Ball) (XO);10.00
+Pen Black (Gel) (UnoMax);10.00
+Pen Black (Gel) (XO);10.00
+Pen Blue (Ball) (Doms);10.00
+Pen Blue (Ball) (Flair Woody);10.00
+Pen Blue (Ball) (UnoMax);10.00
+Pen Blue (Ball) (XO Glow);10.00
+Pen Blue (Ball) (XO);10.00
+Pen Blue (Gel) (Flair);10.00
+Pen Blue (Gel) (HO);10.00
+Pen Blue (Gel) (UnoMax Clear);10.00
+Pen Blue (Gel) (UnoMax Geltron);10.00
+Pen Blue (Gel) (UnoMax Pop);10.00
+pen cartridge (black) (3 piece per pack);10.00
+pen cartridge (blue) (3 piece per pack);10.00
+pen cartridge jar (4 Piece);10.00
+Pen Red (Ball) (UnoMax);10.00
+pen stand;120.00
+pencil (florescent);5.00
+pencil box;90.00
+pencil box;150.00
+pencil box (magnetic);150.00
+pencil box (magnetic);100.00
+pencil box (magnetic) (small);60.00
+pencil box (pencil shape);40.00
+Pencil Compass;20.00
+Pencil Knife;10.00
+pencil pouch (2 zip);48.00
+pencil pouch (blue);250.00
+pencil pouch (small);20.00
+pentonic ball pen (blue);10.00
+Permanent Marker (big) (black);22.00
+Permanent Marker (small) (black);15.00
+photo sheet;8.00
+pilot pen;60.00
+plain marriage cover (white);2.00
+plastic ball (big);10.00
+plastic ball (small);5.00
+Polythene cover (big);6.00
+Polythene cover (small);3.00
+pom pom;15.00
+premier cello tape;7.00
+Printout B/W (Doc);4.00
+Printout Colour;10.00
+Protector;7.00
+Punching Machine (1 Holes);130.00
+Punching Machine (2 Holes);112.00
+Ribbon (Black);10.00
+Ribbon (White);10.00
+ruler (cubic);30.00
+safety pin (big);30.00
+safety pin (extra large);12.00
+safety pin (small);15.00
+scissor (medium);20.00
+small mirror for projects;14.00
+spiral notebook (mini);18.00
+stencil alphabet and numbers (stationary);14.00
+stick file ;10.00
+sticker pack for projects;5.00
+Sticky Notes (1 Set);55.00
+Sticky Notes (2 Set);65.00
+Sticky Notes (3 Sets);75.00
+switch (school project);10.00
+tape (mini);15.00
+tape (small) (for tape dispencer);10.00
+tissue paper;12.00
+transparent hook;6.00
+transparent packing tape (big);50.00
+transparent packing tape (small);25.00
+transparent water bottle (straw);125.00
+transparrent pencil pouch (brown closer);25.00
+transparrent pencil pouch (orange closer);15.00
+transparrent pencil pouch (red closer);15.00
+tulip hanging hook (yellow);60.00
+twine thread (white);30.00
+USB Led (Mini);20.00
+water bootle(transparent);110.00
+water bottle (blue);55.00
+water bottle (metal);350.00
+water bottle (red);75.00
+water bottle (semi transparent);75.00
+water colour (big);25.00
+water colour (small);12.00
+white board marker;30.00
+wooden ruler (big);13.00
+Xerox B/W Doc;2.00
+Xerox Colour;10.00
